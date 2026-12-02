@@ -94,56 +94,66 @@ To apply the patch, follow the steps below.
 
 <h2>Release Changelog</h2>
 <ul>
- <li><b>Version 1.0 (2026-12-02)</b></li>
-  <li>All FMVs are now subtitled in English.</li>
- <li><b>Version 0.9.1 (2025-02-12)</b></li>
- <ul>
-  <li>All dialogue text is now timed to be synchronized with voice acting and lip movements.</li>
-  <li>Saki's name plate in the Status menu now appears in English.</li>
- </ul>
- <li><b>Version 0.9.0 (2024-12-23)</b></li>
- <ul>
-  <li>Initial release.</li>
- </ul>
+    <li>
+        <b>Version 1.0 (2026-12-02)</b>
+        <ul>
+            <li>All FMVs are now subtitled in English.</li>
+        </ul>
+    </li>
+    <li>
+        <b>Version 0.9.1 (2025-02-12)</b>
+        <ul>
+            <li>All dialogue text is now timed to be synchronized with voice acting and lip movements.</li>
+            <li>Saki's name plate in the Status menu now appears in English.</li>
+        </ul>
+    </li>
+    <li>
+        <b>Version 0.9.0 (2024-12-23)</b>
+        <ul>
+            <li>Initial release.</li>
+        </ul>
+    </li>
 </ul>
 
 <h2>What's Changed</h2>
 <img width="250" align="right" src="https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/blob/main/images/whats_changed.png?raw=true">
 <ul>
-   <li>ASCII support has been extended to all text-rendering routines.</li>
-   <li>A new bi-width font has been implemented.</li>
-   <li>All text has been translated to English.</li>
-   <ul>
-    <li>Dialogue text</li>
-    <li>All cutscene text</li>
-    <li>Menu and system messages</li>
-    <li>Staff credits</li>
-   </ul>
-   <li>All FMVs are have been translated and subtitled in English.</li>
+    <li>ASCII support has been extended to all text-rendering routines.</li>
+    <li>A new bi-width font has been implemented.</li>
+    <li>
+        All text has been translated to English.
+        <ul>
+            <li>Dialogue text</li>
+            <li>All cutscene text</li>
+            <li>Menu and system messages</li>
+            <li>Staff credits</li>
+        </ul>
+    </li>
+    <li>All FMVs have been translated and subtitled in English.</li>
 </ul>
 
 <h2>About the Game</h2>
 <table>
-   <tr>
-      <td><b>Title</b></td>
-      <td>Team Innocent: The Point of No Return - "G.C.P.O.SS" (チーム・イノセント　～ザ・ポイント・オブ・ノー・リターン～)</td>
-   </tr>
-   <td><b>Developer</b></td>
-   <td>Hudson Soft Company, Ltd.</td>
-   </tr>
-   <tr>
-      <td><b>Publisher</b></td>
-      <td>Hudson Soft Company, Ltd.</td>
-   </tr>
-   <tr>
-      <td><b>Release Date</b></td>
-      <td>1994-12-23</td>
-   </tr>
-   <tr>
-      <td><b>Supported Peripherals</b></td>
-      <td>FX-PAD</td>
-   </tr>
-   </tr>
+    <tr>
+        <td><b>Title</b></td>
+        <td>Team Innocent: The Point of No Return - "G.C.P.O.SS" (チーム・イノセント　～ザ・ポイント・オブ・ノー・リターン～)</td>
+    </tr>
+    <tr>
+        <td><b>Developer</b></td>
+        <td>Hudson Soft Company, Ltd.</td>
+    </tr>
+    <tr>
+        <td><b>Publisher</b></td>
+        <td>Hudson Soft Company, Ltd.</td>
+    </tr>
+    <tr>
+        <td><b>Release Date</b></td>
+        <td>1994-12-23</td>
+    </tr>
+    <tr>
+        <td><b>Supported Peripherals</b></td>
+        <td>FX-PAD</td>
+    </tr>
 </table>
 <img align="right" src="https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/blob/main/images/about_the_game.png?raw=true">"Team Innocent: The Point of No Return - G.C.P.O.SS" is a thrilling blend of adventure and action, offering players three distinct missions to conquer. Step into the shoes of Saki, the primary heroine, while occasionally taking control of another brave young woman during pivotal moments. As the story unfolds, players will explore diverse, intricately designed locations, gathering essential items, solving clever puzzles, and wielding an array of weapons ranging from pistols to axes.
 <br><br>
