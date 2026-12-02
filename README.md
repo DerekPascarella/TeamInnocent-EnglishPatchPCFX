@@ -5,7 +5,7 @@
 <br><br>
 Fifteen years later, those girls - Saki, Lilis, and Ariel - have grown into determined young women, now serving the Galactic Police. Haunted by their past, they embark on a perilous quest to uncover the truth behind their origins and Cronus's sinister experiments. Their journey unfolds across three life-threatening missions, each more dangerous than the last. Success is uncertain, and survival is far from guaranteed...
 <br><br>
-The latest version of this patch is <a href="https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/releases/download/0.9.1/Team.Innocent.-.The.Point.of.No.Return.-.G.C.P.O.SS.English.v0.9.1.zip">0.9.1</a>.
+The latest version of this patch is <a href="https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/releases/download/1.0/Team.Innocent.-.The.Point.of.No.Return.-.G.C.P.O.SS.English.v1.0.xdelta">1.0</a>.
 
 <h2>Table of Contents</h2>
 
@@ -15,24 +15,26 @@ The latest version of this patch is <a href="https://github.com/DerekPascarella/
 4. [What's Changed](#whats-changed)
 5. [About the Game](#about-the-game)
 6. [Controls](#controls)
-7. [Subtitled FMVs](#subtitled-fmvs)
-8. [Maps](#maps)
-9. [Walkthrough Guide](#walkthrough-guide)
-10. [Launch Trailer](#launch-trailer)
-11. [Current Limitations and Project Roadmap](#current-limitations-and-project-roadmap)
-12. [Reporting Bugs and Typos](#reporting-bugs-and-typos)
+7. [Maps](#maps)
+8. [Walkthrough Guide](#walkthrough-guide)
+9. [Launch Trailer](#launch-trailer)
+10. [Reporting Bugs and Typos](#reporting-bugs-and-typos)
 
 <h2>Patching Instructions</h2>
-This English translation patch release includes a custom patch-applying kit. It specifically targets the <a href="http://redump.org/disc/47966/">Redump</a> rip, and no other version of the original source disc image can be used.
+<img align="right" width="250" src="https://i.imgur.com/r4b04e7.png">This English translation patch release includes an XDelta patch file that can be used with any number of XDelta utilities, such as <a href="https://www.romhacking.net/utilities/704/">Delta Patcher</a>. It specifically targets the <a href="http://redump.org/disc/47966/">Redump</a> rip, and no other version of the original source disc image can be used.
+<br><br>
+Ensure that the original <tt>Team Innocent - The Point of No Return - G.C.P.O.SS (Japan) (Track 02).bin</tt> file has an MD5 checksum of <tt>51583A81B572E2E8ED0DB4503F90BA22</tt>.
 <br><br>
 To apply the patch, follow the steps below.
 <br><br>
 <ol type="1">
-   <li>Extract the <a href="https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/releases/download/0.9.1/Team.Innocent.-.The.Point.of.No.Return.-.G.C.P.O.SS.English.v0.9.1.zip">latest release package ZIP</a> to any folder of your choosing.</li>
-   <li>Place the entire Redump disc image in the <tt>original_redump_disc_image</tt> folder (as per the screenshot below).</li>
-   <img src="https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/blob/main/images/instructions_1.png?raw=true">
-   <li>Launch the <tt>apply_patch.bat</tt> script and watch for status messages as it applies the patch.</li>
-   <li>Upon successful completion, the patched disc image (in CUE/ISO/BIN format) will reside in the <tt>patched_disc_image</tt> folder. This disc image is acceptable for burning and using on real PC-FX hardware, or for using with an emulator.</li>
+   <li>Download the <a href="https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/releases/download/1.0/Team.Innocent.-.The.Point.of.No.Return.-.G.C.P.O.SS.English.v1.0.xdelta">latest release</a>.</li>
+   <li>Launch Delta Patcher, click the settings icon (appears as a gear), enable "Checksum validation", and disable "Backup original file".</li>
+   <li>Click the "Original file" browse icon and select the original <tt>Team Innocent - The Point of No Return - G.C.P.O.SS (Japan) (Track 02).bin</tt> file.</li>
+   <li>Click the "XDelta patch" browse icon and select the <tt>Team Innocent - The Point of No Return - G.C.P.O.SS (English v1.0).xdelta</tt> XDelta patch.</li>
+   <li>Click "Apply patch" to overwrite the original Track 02 BIN file with the patched version.</li>
+   <li>Verify that the patched Track 02 BIN file has an MD5 checksum of <tt>44F5AFD6FFCD85C6446D6B259ECB3E3D</tt>.</li>
+   <li>Leave all other files from the original Redump disc image unchanged, including the CUE file. The resulting disc image is acceptable for burning and using on real PC-FX hardware, or for using with an emulator.</li>
 </ol>
 
 <h2>Credits</h2>
@@ -92,6 +94,8 @@ To apply the patch, follow the steps below.
 
 <h2>Release Changelog</h2>
 <ul>
+ <li><b>Version 1.0 (2026-12-02)</b></li>
+  <li>All FMVs are now subtitled in English.</li>
  <li><b>Version 0.9.1 (2025-02-12)</b></li>
  <ul>
   <li>All dialogue text is now timed to be synchronized with voice acting and lip movements.</li>
@@ -111,10 +115,11 @@ To apply the patch, follow the steps below.
    <li>All text has been translated to English.</li>
    <ul>
     <li>Dialogue text</li>
-    <li>Non-FMV cutscene text</li>
+    <li>All cutscene text</li>
     <li>Menu and system messages</li>
     <li>Staff credits</li>
    </ul>
+   <li>All FMVs are have been translated and subtitled in English.</li>
 </ul>
 
 <h2>About the Game</h2>
@@ -237,78 +242,6 @@ Players choose their combat style from four dynamic modes: punching, kicking, sh
    </table>
 </ul>
 
-<h2>Subtitled FMVs</h2>
-<img align="right" src="https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/blob/main/images/subtitled_fmvs.png?raw=true">Although re-encoded subtitled FMVs have not been integrated into the patched game directly as of version 0.9.1 (see the <a href="#current-limitations-and-project-roadmap">Current Limitations and Project Roadmap</a> section), players can still watch them in order to gain a full-scope understanding of the story behind "Team Innocent: The Point of No Return - G.C.P.O.SS".
-<br><br>
-These subtitled videos are accessible in <a href="https://www.youtube.com/playlist?list=PL4AWCBi_wPDf1fqTHrkHodmg8y0A5f7bS">this YouTube playlist</a>. There are seven in total, with their location in the game noted below.
-<br><br>
-<table>
-   <tr>
-      <td>
-         <b>Video Name</b>
-      </td>
-      <td>
-         <b>Location</b>
-      </td>
-   </tr>
-   <tr>
-      <td>
-         Team Innocent Opening
-      </td>
-      <td>
-         Prologue
-      </td>
-   </tr>
-   <tr>
-      <td>
-         Saki's Shower
-      </td>
-      <td>
-         Mission 1
-      </td>
-   </tr>
-   <tr>
-      <td>
-         Cronus' Exposition
-      </td>
-      <td>
-         Mission 2
-      </td>
-   </tr>
-   <tr>
-      <td>
-         Cronus' Trial
-      </td>
-      <td>
-         Mission 3
-      </td>
-   </tr>
-   <tr>
-      <td>
-         G.C.P.O. Meeting
-      </td>
-      <td>
-         Mission 3
-      </td>
-   </tr>
-   <tr>
-      <td>
-         Cronus and His Girls
-      </td>
-      <td>
-         Mission 3
-      </td>
-   </tr>
-   <tr>
-      <td>
-         Human Experimentation
-      </td>
-      <td>
-         Mission 3
-      </td>
-   </tr>   
-</table>
-
 <h2>Maps</h2>
 Explore every corner of the game with detailed area maps for all three missions! Click the image below to dive into these handy guides and ensure you never miss a crucial item, hidden path, or puzzle solution.
 <br><br>
@@ -325,16 +258,6 @@ For additional help, players should remember to check out the resources availabl
 Watch the exciting patch launch trailer created by Benjamin Yoder of the <a href="https://www.youtube.com/@pcfxfanclub">PC-FX Fan Club</a>.
 <br><br>
 <a href="https://www.youtube.com/watch?v=qzWImt_OggQ"><img border="0" width="395" height="309" src="https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/blob/main/images/trailer.png?raw=true"></a>
-
-<h2>Current Limitations and Project Roadmap</h2>
-As of version 0.9.1, this English translation patch has the following limitations.
-<br><br>
-<ul>
-   <li>
-      The challenging nature of working with the PC-FX console has prevented the re-encoding and direct integration of subtitled FMVs into the patched game. While the project aims to eventually include subtitled FMVs in the patched game itself, they are presently available separately for players to watch (see the <a href="#subtitled-fmvs">Subtitled FMVs</a> section).
-      <br><br>
-   </li>
-</ul>
 
 <h2>Reporting Bugs and Typos</h2>
 Even after extensive testing on both real hardware and on emulators, the presence of bugs or typos may be possible. Should a player encounter any such issue, it's kindly requested that they <a href="https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/issues/new">submit a new issue</a> to this project page, including as much detailed information as possible.
