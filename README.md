@@ -5,7 +5,7 @@
 <br><br>
 Fifteen years later, those girls - Saki, Lilis, and Ariel - have grown into determined young women, now serving the Galactic Police. Haunted by their past, they embark on a perilous quest to uncover the truth behind their origins and Cronus's sinister experiments. Their journey unfolds across three life-threatening missions, each more dangerous than the last. Success is uncertain, and survival is far from guaranteed...
 <br><br>
-The latest version of this patch is <a href="https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/releases/download/1.0/Team.Innocent.-.The.Point.of.No.Return.-.G.C.P.O.SS.English.v1.0.xdelta">1.0</a>.
+The latest version of this patch is <a href="https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/releases/download/1.0/Team.Innocent.English.v1.0.xdelta">1.0</a>.
 
 <h2>Table of Contents</h2>
 
@@ -28,7 +28,7 @@ Ensure that the original <tt>Team Innocent - The Point of No Return - G.C.P.O.SS
 To apply the patch, follow the steps below.
 <br><br>
 <ol type="1">
-   <li>Download the <a href="https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/releases/download/1.0/Team.Innocent.-.The.Point.of.No.Return.-.G.C.P.O.SS.English.v1.0.xdelta">latest release</a>.</li>
+   <li>Download the <a href="https://github.com/DerekPascarella/TeamInnocent-EnglishPatchPCFX/releases/download/1.0/Team.Innocent.English.v1.0.xdelta">latest release</a>.</li>
    <li>Launch Delta Patcher, click the settings icon (appears as a gear), enable "Checksum validation", and disable "Backup original file".</li>
    <li>Click the "Original file" browse icon and select the original <tt>Team Innocent - The Point of No Return - G.C.P.O.SS (Japan) (Track 02).bin</tt> file.</li>
    <li>Click the "XDelta patch" browse icon and select the <tt>Team Innocent - The Point of No Return - G.C.P.O.SS (English v1.0).xdelta</tt> XDelta patch.</li>
